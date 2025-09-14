@@ -1,0 +1,5 @@
+{
+    To send id to url do this
+
+    href="thread.php?threadid= ' . $id . ' "
+}
